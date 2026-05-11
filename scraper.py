@@ -10,6 +10,8 @@ from fetcher import fetch_balanced_reviews_filtered
 from writer import append_combined_csv, update_log, write_per_app_csv, write_per_app_json
 
 
+import utils.transport
+import utils.session
 def extract_app_id(raw: str) -> str:
     raw = raw.strip()
     match = re.search(r"[?&]id=([a-zA-Z0-9._]+)", raw)
